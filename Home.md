@@ -1,4 +1,5 @@
-# Who's there---A facial recognition solution designed for people with low-vision
+# Who's there 
+### -- A facial recognition solution designed for people with low-vision
 
 This repository contains our solution for "Facial Recognition" based on OpenFace library;
 
