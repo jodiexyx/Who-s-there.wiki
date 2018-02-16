@@ -11,6 +11,4 @@ Contacts removal;
 
 ## Pipeline: 
 When walking into a room with a camera-mounted glass frame, the user will be notified by the vocal instruction if someone walks into the sight; If it is detected as an existing contact, the software will say out the name of the contact; If not, the user could choose whether or not to add as a new contact by taking pictures and recording the name. In addition, the user could delete the contact during playback of the contacts' names.
-file:///Users/jodie/Desktop/pic1.png
 
-![](/Users/jodie/Desktop/pic1.png)
